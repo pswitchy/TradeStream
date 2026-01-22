@@ -1,0 +1,20 @@
+{
+  "name": "portfolio-tracker",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "install-all": "npm install && cd auth-service && npm install && cd ../market-service && npm install && cd ../client && npm install",
+    "start": "concurrently \"npm run start:auth\" \"npm run start:market\" \"npm run start:client\"",
+    "start:auth": "cd auth-service && npm run dev",
+    "start:market": "cd market-service && npm run dev",
+    "start:client": "cd client && ng serve"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "concurrently": "^9.2.1"
+  }
+}
